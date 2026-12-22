@@ -1,4 +1,4 @@
-<img width="200" height="200" alt="num" src="https://github.com/user-attachments/assets/8b413a1b-f351-4553-9d13-3fb637e1bcf3" /><img width="1254" height="1254" alt="logo" src="https://github.com/user-attachments/assets/e5e3087a-0755-42f9-9d5e-26ccbc24eff0" />
+<img width="200" height="200" alt="num" src="https://github.com/user-attachments/assets/8b413a1b-f351-4553-9d13-3fb637e1bcf3" /><img width="200" height="200" alt="logo" src="https://github.com/user-attachments/assets/e5e3087a-0755-42f9-9d5e-26ccbc24eff0" />
 
 KhmerREX is a personal finance management mobile application designed to help users track their income and expenses, manage multiple virtual wallets, monitor spending, set saving goals, and make better financial decisions.
 The application provides a simple and convenient way for users to record daily transactions, view financial summaries, manage budgets, and understand where their money goes.
