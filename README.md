@@ -27,15 +27,15 @@ Visual suggestion: Show mobile app screenshots for Home, Wallet, Transaction, Ca
 
 Build By Yoeun Panha
 
-<img width="400" height="400" alt="d2adeefa-9af0-4d1b-8c2d-dcb0cc3ca287" src="https://github.com/user-attachments/assets/6a159678-8c3a-4253-809b-697adef331fd" />
+<img width="150" height="200" alt="d2adeefa-9af0-4d1b-8c2d-dcb0cc3ca287" src="https://github.com/user-attachments/assets/6a159678-8c3a-4253-809b-697adef331fd" />
 
 Contributors: 
 
-<img width="300" height="400" alt="leang" src="https://github.com/user-attachments/assets/c35a7043-10cd-48a1-bedc-0feec841d4cb" />
+<img width="100" height="200" alt="leang" src="https://github.com/user-attachments/assets/c35a7043-10cd-48a1-bedc-0feec841d4cb" />
 
 Mr. Vann Leang
 
-<img width="300" height="400" alt="monour" src="https://github.com/user-attachments/assets/c034edb8-b419-4b4c-8822-db54d1ea2062" />
+<img width="150" height="200" alt="monour" src="https://github.com/user-attachments/assets/c034edb8-b419-4b4c-8822-db54d1ea2062" />
 
 Mr. Nem Monour
 
